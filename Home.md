@@ -6,7 +6,10 @@ Note: Data used in the projects (accessed under data directory) is for demonstra
 
 ##  Contents
 ###  Data Analysis and Visualisation
-![power BI Dashboard](screenshot/spot4.png)   ![excel1](screenshot/swm4.png)  ![excel2](screenshot/3p.png) ![presentation on waste management](screenshot/waiste pp.png)
+![power BI Dashboard](screenshot/spot4.png)  
+ ![excel1](screenshot/swm4.png) 
+ ![excel2](screenshot/3p.png)
+ ![presentation on waste management](screenshot/waiste pp.png)
 
 R:
 Visualisation of Coronovirus Case Statistics using R, Shiny and Plotly.
