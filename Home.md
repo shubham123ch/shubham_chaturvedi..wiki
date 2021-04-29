@@ -5,7 +5,7 @@ Repository containing portfolio of data science projects completed by me for aca
 Note: Data used in the projects (accessed under data directory) is for demonstration purposes only.
 
 ##  Contents
-###  Data Analysis and Visualisation
+###  Data Analysis and Visualisation:
 ![power BI Dashboard](https://github.com/shubham123ch/shubham_chaturvedi.github.io/blob/gh-pages/screenshot/spot4.png) ![excel1](https://github.com/shubham123ch/shubham_chaturvedi.github.io/blob/gh-pages/screenshot/swm4.png) ![excel2](https://github.com/shubham123ch/shubham_chaturvedi.github.io/blob/gh-pages/screenshot/3p.png) ![presentation](https://github.com/shubham123ch/shubham_chaturvedi.github.io/blob/gh-pages/screenshot/waiste%20pp.png) 
  
 
@@ -13,14 +13,14 @@ R:
 Visualisation of Coronovirus Case Statistics using R, Shiny and Plotly.
 https://github.com/shubham123ch/3.shiny-project-coursera#visualisation-of-coronovirus-case-statistics-using-r-shiny-and-plotly.
 
-###   Machine Learning
+###   Machine Learning:
 
 
 
 ###  Deep Learning: 
 
 
-Tools: scikit-learn, Pandas, Seaborn, Matplotlib,tensorflow.
+
 
 ### Natural Language Processing:
 
@@ -31,12 +31,12 @@ Tools: NLTK,TM.
 
 ##  Micro Projects:
 1. Python:
-zomato_rating
+* Financial Analysis
 https://github.com/shubham123ch/zomato_rating
 
 
 
-2. R
+
 
 
 
