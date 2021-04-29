@@ -1,4 +1,4 @@
-                                                          Shubham kumar chaturvedi
+                                                          
  # Data Science Portfolio
 Repository containing portfolio of data science projects completed by me for academic, self learning, and hobby purposes. Presented in the form of iPython Notebooks,R markdown files and web app .
 
@@ -6,11 +6,7 @@ Note: Data used in the projects (accessed under data directory) is for demonstra
 
 ##  Contents
 ###  Data Analysis and Visualisation
-
-Python:
-
-
-Tools: Pandas,Seaborn and Matplotlib.
+![power BI Dashboard](screenshot/spot4.png)   ![excel1](screenshot/swm4.png)  ![excel2](screenshot/3p.png) ![presentation on waste management](screenshot/waiste pp.png)
 
 R:
 Visualisation of Coronovirus Case Statistics using R, Shiny and Plotly.
