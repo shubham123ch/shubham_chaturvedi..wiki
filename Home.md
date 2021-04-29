@@ -6,7 +6,7 @@ Note: Data used in the projects (accessed under data directory) is for demonstra
 
 ##  Contents
 ###  Data Analysis and Visualisation
-![power BI Dashboard](screenshot/spot4.png)  
+![power BI Dashboard](https://github.com/shubham123ch/shubham_chaturvedi.github.io/blob/gh-pages/screenshot/spot4.png)  
  
 
 R:
