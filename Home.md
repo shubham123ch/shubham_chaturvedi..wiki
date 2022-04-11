@@ -25,11 +25,43 @@ https://github.com/shubham123ch/3.shiny-project-coursera#visualisation-of-corono
 
 Artificial Neural Network, or ANN, is a group of multiple perceptrons/ neurons at each layer. ANN is also known as a Feed-Forward Neural network because inputs are processed only in the forward direction
 
+#### Package Size Recognition(DL)/TRANSPORT:
 
+to check the package size , shape etc and
+estimate the real cost is always a big.
+An automated system which can analyze the package size, shape etc. and
+estimate the probabe cost for that package.
 
 ### Convolution Neural Network (CNN)
 
- Though convolutional neural networks were introduced to solve problems related to image data, they perform impressively on sequential inputs as well.
+Though convolutional neural networks were introduced to solve problems related to image data, they perform impressively on sequential inputs as well.
+
+
+
+---
+#### Object Size Recognition(CV)/TRANSPORT:
+The main objective here is –
+1. The user should allow to give various pictures from 360 degree angles for any box.
+2. It will take every input and will do fully check & give the value (length, height, width,volume etc) after clicking the submit button.
+3.I can add more features as per requirement.
+
+---
+
+
+#### Brand Recognition(CV)/MARKETING:
+Here our objectives are:-
+1. To detect the brands logos are appearing in any content like videos, images etc.
+2. From their make an analysis to calculate earned media from the content.
+3. Determine the cost estimation for the creators whose content it belong to.
+
+---
+#### Environment and Substrate Monitoring system for agricultural solutions (ESMAS)(DEEP CV)/AGRICULTURE:
+The goal of this project is to provide -
+a complete automated hardware and software solution to stream real-time data coming
+from various sensors to forecast or generate reports and to feed this information to relevant other systems (like UGVs) for providing cutting-edge agriculture solutions
+
+----
+
 
 
 ### Recurrent Neural Networks (RNN)
