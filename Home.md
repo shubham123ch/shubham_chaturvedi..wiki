@@ -21,6 +21,23 @@ https://github.com/shubham123ch/3.shiny-project-coursera#visualisation-of-corono
 
 ###  Deep Learning: 
 
+#### Artificial Neural Network (ANN)
+Artificial Neural Network, or ANN, is a group of multiple perceptrons/ neurons at each layer. ANN is also known as a Feed-Forward Neural network because inputs are processed only in the forward direction
+-----
+
+
+#### Convolution Neural Network (CNN)
+Though convolutional neural networks were introduced to solve problems related to image data, they perform impressively on sequential inputs as well.
+------
+
+#### Recurrent Neural Networks (RNN)
+to solve the problems related to:
+-----
+Time Series data
+Text data
+Audio data
+
+
 
 
 
