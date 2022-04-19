@@ -102,6 +102,13 @@ https://github.com/shubham123ch/Data-Science-Capstone#data-science-capstone.
 https://github.com/shubham123ch/Financial_analysis.
 
 2.Web_Scrape:
+collaborative task to fetch data and generate insight.
+
+https://github.com/shubham123ch/ts-mesh-pipeline
+
+3.Django_Api_Jwt Task:
+To create login page with JWT authentication.
+https://github.com/shubham123ch/django_API_JWT
 
 
 ------
