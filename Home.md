@@ -108,14 +108,14 @@ https://github.com/shubham123ch/ts-mesh-pipeline
 
 3.Django_Api_Jwt Task:
 To create login page with JWT authentication.
+
 https://github.com/shubham123ch/django_API_JWT
 
 
 ------
 ##  Major Projects:
 #### CHATTING SYSTEM:
- 
-  https://github.com/shubham123ch/chat-system.git
+        https://github.com/shubham123ch/chat-system.git
 ------
 ---
 If you liked what you saw, want to have a chat with me about the portfolio, work opportunities, or collaboration, please send an email at shubham123ch@gmail.com .
