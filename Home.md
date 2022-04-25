@@ -1,5 +1,5 @@
                                                           
-# Data Science Portfolio
+# Projects Portfolio
 Repository containing portfolio of data science projects completed by me for academic, self learning, and hobby purposes. Presented in the form of iPython Notebooks,R markdown files and web app .
 
 Note: Data used in the projects (accessed under data directory) is for demonstration purposes only.
@@ -16,7 +16,8 @@ Visualisation of Coronovirus Case Statistics using R, Shiny and Plotly.
 https://github.com/shubham123ch/3.shiny-project-coursera#visualisation-of-coronovirus-case-statistics-using-r-shiny-and-plotly.
 
 ##  Machine Learning and AIOPS:
-### Consumer Complaint Analysis (AIOPS PROJECT):
+
+#### 1.Consumer Complaint Analysis (AIOPS PROJECT):
 Problem Statement:
 Design and build a scalable machine learning/DL pipeline to predict given consumer complaint will be disputed or not.
 
@@ -24,68 +25,68 @@ Design and build a scalable machine learning/DL pipeline to predict given consum
 ##  Deep Learning: 
 
 ### Artificial Neural Network (ANN)
-
+---
 Artificial Neural Network, or ANN, is a group of multiple perceptrons/ neurons at each layer. ANN is also known as a Feed-Forward Neural network because inputs are processed only in the forward direction
 
-#### Package Size Recognition(DL)/TRANSPORT:
-
+#### 1.Package Size Recognition(DL)/TRANSPORT:
 to check the package size , shape etc and
 estimate the real cost is always a big.
 An automated system which can analyze the package size, shape etc. and
 estimate the probabe cost for that package.
 
 ### Convolution Neural Network (CNN)
-
+---
 Though convolutional neural networks were introduced to solve problems related to image data, they perform impressively on sequential inputs as well.
 
 
 
----
-#### Object Size Recognition(CV)/TRANSPORT:
+
+#### 1.Object Size Recognition(CV)/TRANSPORT:
 The main objective here is –
 1. The user should allow to give various pictures from 360 degree angles for any box.
 2. It will take every input and will do fully check & give the value (length, height, width,volume etc) after clicking the submit button.
 3.I can add more features as per requirement.
 
----
+--
 
 
-#### Brand Recognition(CV)/MARKETING:
+#### 2.Brand Recognition(CV)/MARKETING:
 Here our objectives are:-
 1. To detect the brands logos are appearing in any content like videos, images etc.
 2. From their make an analysis to calculate earned media from the content.
 3. Determine the cost estimation for the creators whose content it belong to.
 
----
-#### Environment and Substrate Monitoring system for agricultural solutions (ESMAS)(DEEP CV)/AGRICULTURE:
+--
+#### 3.Environment and Substrate Monitoring system for agricultural solutions (ESMAS)(DEEP CV)/AGRICULTURE:
 The goal of this project is to provide -
 a complete automated hardware and software solution to stream real-time data coming
 from various sensors to forecast or generate reports and to feed this information to relevant other systems (like UGVs) for providing cutting-edge agriculture solutions
 
-----
+---
 
 
 
-### Recurrent Neural Networks (RNN)
+### Recurrent Neural Networks (RNN):
 
 to solve the problems related to:
-
 Time Series data
 Text data
 Audio data
 
+
+---
 ### Generative Adversarial Networks (GANs):
 
 Generative Adversarial Networks are an approach to generative modeling using deep learning methods, such as convolutional neural networks.
 Generative modeling is an unsupervised learning task in machine learning that involves automatically discovering and learning the regularities or patterns in input data
 
+
+---
 ### Graph Neural Network (GNN):
 GNNs are neural networks that can be directly applied to graphs, and provide an easy way to do node-level, edge-level, and graph-level prediction tasks.
 
 
-----
-
-
+---
 
 ## Natural Language Processing:
 
@@ -116,6 +117,6 @@ https://github.com/shubham123ch/django_API_JWT
 ##  Major Projects:
 ## CHATTING SYSTEM:
 #### https://github.com/shubham123ch/chat-system.git
-------
+
 ---
 If you liked what you saw, want to have a chat with me about the portfolio, work opportunities, or collaboration, please send an email at shubham123ch@gmail.com .
