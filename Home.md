@@ -38,7 +38,8 @@ estimate the probabe cost for that package.
 ### Convolution Neural Network (CNN)
 ---
 Though convolutional neural networks were introduced to solve problems related to image data, they perform impressively on sequential inputs as well.
-
+1. Pataa: Property Image Classification: 
+> https://github.com/shubham123ch/Pataa_image_classifier
 
 
 
