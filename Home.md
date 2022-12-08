@@ -18,7 +18,7 @@ Note: Data used in the projects (accessed under data directory) is for demonstra
 ----
 R:
 Visualisation of Coronovirus Case Statistics using R, Shiny and Plotly.
-https://github.com/shubham123ch/3.shiny-project-coursera#visualisation-of-coronovirus-case-statistics-using-r-shiny-and-plotly.
+> https://github.com/shubham123ch/3.shiny-project-coursera#visualisation-of-coronovirus-case-statistics-using-r-shiny-and-plotly.
 
 
 ##  Machine Learning and AIOPS:
@@ -43,12 +43,12 @@ estimate the probabe cost for that package.
 ### Convolution Neural Network (CNN)
 ---
 Though convolutional neural networks were introduced to solve problems related to image data, they perform impressively on sequential inputs as well.
-1. Pataa: Property Image Classification: 
+### 1. Pataa Navigation: Property Image Classification: 
 > https://github.com/shubham123ch/Pataa_image_classifier
 
 
 
-#### 1.Object Size Recognition(CV)/TRANSPORT:
+#### 2.Object Size Recognition(CV)/TRANSPORT:
 The main objective here is –
 1. The user should allow to give various pictures from 360 degree angles for any box.
 2. It will take every input and will do fully check & give the value (length, height, width,volume etc) after clicking the submit button.
@@ -57,35 +57,28 @@ The main objective here is –
 --
 
 
-#### 2.Brand Recognition(CV)/MARKETING:
+#### 3.Brand Recognition(CV)/MARKETING:
 Here our objectives are:-
-1. To detect the brands logos are appearing in any content like videos, images etc.
-2. From their make an analysis to calculate earned media from the content.
+1. To detect the brands logos are appearing in any content like videos, images, Box & Objects etc.
+2. From their make an analysis to calculate earned media from the content or Classify the brand collections.
 3. Determine the cost estimation for the creators whose content it belong to.
 
 --
-#### 3.Environment and Substrate Monitoring system for agricultural solutions (ESMAS)(DEEP CV)/AGRICULTURE:
-The goal of this project is to provide -
-a complete automated hardware and software solution to stream real-time data coming
-from various sensors to forecast or generate reports and to feed this information to relevant other systems (like UGVs) for providing cutting-edge agriculture solutions
-
 ---
 
+## Natural Language Processing:
 
 
-### Recurrent Neural Networks (RNN):
+A Shiny app that takes as input a phrase (multiple words) in a text box input and outputs a prediction of the next word.
+> https://github.com/shubham123ch/Data-Science-Capstone#data-science-capstone.
 
-to solve the problems related to:
-Time Series data
-Text data
-Audio data
 
 
 ---
 ### Generative Adversarial Networks (GANs):
 
 Generative Adversarial Networks are an approach to generative modeling using deep learning methods, such as convolutional neural networks.
-Generative modeling is an unsupervised learning task in machine learning that involves automatically discovering and learning the regularities or patterns in input data
+Generative modeling is an unsupervised learning task in machine learning that involves automatically discovering and learning the regularities or patterns in input data.
 
 
 ---
@@ -95,11 +88,18 @@ GNNs are neural networks that can be directly applied to graphs, and provide an 
 
 ---
 
-## Natural Language Processing:
+### Recurrent Neural Networks (RNN):
 
+to solve the problems related to:
+Time Series data
+Text data
+Audio data
 
-A Shiny app that takes as input a phrase (multiple words) in a text box input and outputs a prediction of the next word.
-https://github.com/shubham123ch/Data-Science-Capstone#data-science-capstone.
+---
+#### 4.Environment and Substrate Monitoring system for agricultural, space and transport solutions(ESMAS).[All in one]/[(DEEP CV, RNN & NLP, Big Data, Data Analysis)]:
+The goal of this project is to provide -
+a complete automated hardware and software solution to stream real-time data coming
+from various sensors to forecast or generate reports and to feed this information to relevant other systems (like UGVs) for providing cutting-edge agriculture, space, transport solutions.
 
 
 -------
@@ -107,23 +107,23 @@ https://github.com/shubham123ch/Data-Science-Capstone#data-science-capstone.
 #### Python:
 1 Financial Analysis:
 
-https://github.com/shubham123ch/Financial_analysis.
+> https://github.com/shubham123ch/Financial_analysis.
 
 2.Web_Scrape:
 collaborative task to fetch data and generate insight.
 
-https://github.com/shubham123ch/ts-mesh-pipeline
+> https://github.com/shubham123ch/ts-mesh-pipeline
 
 3.Django_Api_Jwt Task:
 To create login page with JWT authentication.
 
-https://github.com/shubham123ch/django_API_JWT
+> https://github.com/shubham123ch/django_API_JWT
 
 
 ------
 ##  Major Projects:
-## CHATTING SYSTEM:
-#### https://github.com/shubham123ch/chat-system.git
+### CHATTING SYSTEM:
+> https://github.com/shubham123ch/chat-system.git
 
 ---
 If you liked what you saw, want to have a chat with me about the portfolio, work opportunities, or collaboration, please send an email at shubham123ch@gmail.com .
