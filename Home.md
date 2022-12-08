@@ -97,10 +97,10 @@ Audio data
 
 ---
 [All in one]
-### Environment and Substrate Monitoring system for agricultural, space and transport solutions(ESMAS).[(DEEP CV, RNN & NLP, Big Data, Data Analysis)]:
+### Environment and Substrate Monitoring system for agricultural, space and transport and manufacturing solutions(ESMAS).[(DEEP CV, RNN & NLP, Big Data, Data Analysis)]:
 The goal of this project is to provide -
 a complete automated hardware and software solution to stream real-time data coming
-from various sensors to forecast or generate reports and to feed this information to relevant other systems (like UGVs) for providing cutting-edge agriculture, space, transport solutions.
+from various sensors to forecast or generate reports and to feed this information to relevant other systems (like UGVs) for providing cutting-edge agriculture, space, transport, manufacturing solutions.
 
 
 -------
