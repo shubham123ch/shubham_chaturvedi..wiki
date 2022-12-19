@@ -72,7 +72,8 @@ Here our objectives are:-
 A Shiny app that takes as input a phrase (multiple words) in a text box input and outputs a prediction of the next word.
 > https://github.com/shubham123ch/Data-Science-Capstone#data-science-capstone.
 
-
+Pataa Navigation: Sound Detector and classifier 
+> https://github.com/shubham123ch/Pataa_sound_classifier
 
 ---
 ### Generative Adversarial Networks (GANs):
