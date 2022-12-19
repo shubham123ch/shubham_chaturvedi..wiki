@@ -23,7 +23,7 @@ Visualisation of Coronovirus Case Statistics using R, Shiny and Plotly.
 
 ##  Machine Learning and AIOPS:
 
-#### 1.Consumer Complaint Analysis (AIOPS PROJECT):
+#### Consumer Complaint Analysis (AIOPS PROJECT):
 Problem Statement:
 Design and build a scalable machine learning/DL pipeline to predict given consumer complaint will be disputed or not.
 
@@ -34,7 +34,7 @@ Design and build a scalable machine learning/DL pipeline to predict given consum
 ---
 Artificial Neural Network, or ANN, is a group of multiple perceptrons/ neurons at each layer. ANN is also known as a Feed-Forward Neural network because inputs are processed only in the forward direction
 
-#### 1.Package Size Recognition(DL)/TRANSPORT:
+#### Package Size Recognition(DL)/TRANSPORT:
 to check the package size , shape etc and
 estimate the real cost is always a big.
 An automated system which can analyze the package size, shape etc. and
@@ -43,12 +43,13 @@ estimate the probabe cost for that package.
 ### Convolution Neural Network (CNN)
 ---
 Though convolutional neural networks were introduced to solve problems related to image data, they perform impressively on sequential inputs as well.
-### 1. Pataa Navigation: Property Image Classification: 
+####  Pataa Navigation: Property Image Classification: 
 > https://github.com/shubham123ch/Pataa_image_classifier
 
+#### Automatic number-plate recognition with OCR (ANPR):
+>
 
-
-#### 2.Object Size Recognition(CV)/TRANSPORT:
+#### Object Size Recognition(CV)/TRANSPORT:
 The main objective here is –
 1. The user should allow to give various pictures from 360 degree angles for any box.
 2. It will take every input and will do fully check & give the value (length, height, width,volume etc) after clicking the submit button.
@@ -57,7 +58,7 @@ The main objective here is –
 --
 
 
-#### 3.Brand Recognition(CV)/MARKETING:
+#### Brand Recognition(CV)/MARKETING:
 Here our objectives are:-
 1. To detect the brands logos are appearing in any content like videos, images, Box & Objects etc.
 2. From their make an analysis to calculate earned media from the content or Classify the brand collections.
@@ -108,16 +109,16 @@ from various sensors to forecast or generate reports and to feed this informatio
 -------
 ##  Micro Projects:
 #### Python:
-1 Financial Analysis:
+ Financial Analysis:
 
 > https://github.com/shubham123ch/Financial_analysis.
 
-2.Web_Scrape:
+ Web_Scrape:
 collaborative task to fetch data and generate insight.
 
 > https://github.com/shubham123ch/ts-mesh-pipeline
 
-3.Django_Api_Jwt Task:
+ Django_Api_Jwt Task:
 To create login page with JWT authentication.
 
 > https://github.com/shubham123ch/django_API_JWT
