@@ -75,6 +75,15 @@ A Shiny app that takes as input a phrase (multiple words) in a text box input an
 Pataa Navigation: Sound Detector and classifier 
 > https://github.com/shubham123ch/Pataa_sound_classifier
 
+
+### Recurrent Neural Networks (RNN):
+
+to solve the problems related to:
+Time Series data
+Text data
+Audio data
+
+
 ---
 ### Generative Adversarial Networks (GANs):
 
@@ -89,14 +98,6 @@ GNNs are neural networks that can be directly applied to graphs, and provide an 
 
 ---
 
-### Recurrent Neural Networks (RNN):
-
-to solve the problems related to:
-Time Series data
-Text data
-Audio data
-
----
 [All in one]
 ### Environment and Substrate Monitoring system for agricultural, space and transport and manufacturing solutions(ESMAS).[(DEEP CV, RNN & NLP, Big Data, Data Analysis)]:
 The goal of this project is to provide -
