@@ -77,7 +77,7 @@ Pataa Navigation: Sound Detector and classifier
 > https://github.com/shubham123ch/Pataa_sound_classifier
 
 
-### Recurrent Neural Networks (RNN):
+### Recurrent Neural Networks (RNN)/GRU/LSTM/ENCODER/DECODER/BERT/GPT:
 
 to solve the problems related to:
 Time Series data
