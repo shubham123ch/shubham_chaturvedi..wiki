@@ -40,7 +40,7 @@ estimate the real cost is always a big.
 An automated system which can analyze the package size, shape etc. and
 estimate the probabe cost for that package.
 
-### Convolution Neural Network (CNN/Fast R-CNN/Faster R-CNN/YOLO/SSD/DeepSORT)
+### Convolution Neural Network (CNN/Fast R-CNN/Faster R-CNN/YOLO/SSD/Detectron/DeepSORT)
 ---
 Though convolutional neural networks were introduced to solve problems related to image data, they perform impressively on sequential inputs as well.
 ####  Pataa Navigation: Property Image Classification: 
