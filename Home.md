@@ -40,7 +40,7 @@ Visualisation of Coronovirus Case Statistics using R, Shiny and Plotly.
 > https://github.com/shubham123ch/3.shiny-project-coursera#visualisation-of-coronovirus-case-statistics-using-r-shiny-and-plotly.
 
 
-##  Machine Learning and AIOPS:
+##  Machine Learning/PySpark and AIOPS:
 
 ### Consumer Complaint Analysis (AIOPS PROJECT/NLP):
 Mar 2022 - Feb 2023(completed)
