@@ -1,15 +1,34 @@
                                                           
 # Projects Portfolio
-Repository containing portfolio of data science projects completed by me for academic, self learning, and hobby purposes. Presented in the form of iPython Notebooks,R markdown files and web app .
+Repository containing portfolio of data science projects completed by me for academic, self learning, and hobby purposes. Presented in the form of iPython Notebooks,Python,R markdown files and web app .
 
 Note: Data used in the projects (accessed under data directory) is for demonstration purposes only.
 
 ##  Contents
 ##  Data Analysis and Visualisation:
+
+### Pataa Heatmap/GIS Dashboard(https://pataa.in/heatmap)
+Jul 2022 - Oct 2022
+
+Associated with Pataa®
+The in-depth analysis of causes such as the number of Pataa accounts created followed by regions,targeted areas.Therefore continuous monitoring of regions is mandatory. An Automatic/Api based data control System can prove to be a solution to above mentioned problems. 
+Automatic Traffic Counter Control can also help in drawing inferences from the recorded data.
+
+#### Tech Stack Used: 
+Front End- HTML/CSS/JS.
+Backend- Python(flask),Java Script(Leaflet,D3.js,anychart.js ),Geoserver.
+Database- PostgreSQL,Postgis.
+Deployment- AWS.
+
 ![Pataa GIS Dashboard](https://github.com/shubham123ch/shubham_chaturvedi./blob/gh-pages/screenshot/city_level_intregation4.png)
 ![](https://github.com/shubham123ch/shubham_chaturvedi./blob/gh-pages/screenshot/mp_city_data.png)
 ![](https://github.com/shubham123ch/shubham_chaturvedi./blob/gh-pages/screenshot/mobile1.png)
 ![](https://github.com/shubham123ch/shubham_chaturvedi./blob/gh-pages/screenshot/mobile2.png)
+
+### Satna Smart City Development Limited · Internship
+Sep 2020 - Dec 2020 · 4 mos
+
+Working with data reports & Preprocessing,Dashboard,Infographics,RFP(request for proposal) using advance excel and power BI.
 ![power BI Dashboard](https://github.com/shubham123ch/shubham_chaturvedi.github.io/blob/gh-pages/screenshot/spot4.png)
 ![excel1](https://github.com/shubham123ch/shubham_chaturvedi.github.io/blob/gh-pages/screenshot/swm4.png) 
 ![excel2](https://github.com/shubham123ch/shubham_chaturvedi.github.io/blob/gh-pages/screenshot/3p.png)
@@ -23,9 +42,30 @@ Visualisation of Coronovirus Case Statistics using R, Shiny and Plotly.
 
 ##  Machine Learning and AIOPS:
 
-#### Consumer Complaint Analysis (AIOPS PROJECT):
-Problem Statement:
-Design and build a scalable machine learning/DL pipeline to predict given consumer complaint will be disputed or not.
+### Consumer Complaint Analysis (AIOPS PROJECT/NLP):
+Mar 2022 - Feb 2023(completed)
+#### Problem Statement
+Complaints can give us insights into problems people are experiencing in the marketplace and help us to undestand the reason and do necessary modification in exisiting financial product if required.
+
+#### Solution Proposed: 
+By understanding existing complaints registered against financial products we can create an ML model that can help us to identify newly registered complaints whether they are problematic or not and accordingly company can take quick action to resolve the issue, and satisfy the customer's need.
+
+#### Tech Stack Used:
+1. Python 
+2. PySpark
+3. PySpark ML
+4. Airflow as Scheduler
+5. MongoDB
+6. S3 Bucket
+7. Artifact Registry
+
+#### Dashboarding:
+1. Grafana
+2. Prometheus
+3. Node Exporter
+4. Promtail
+5. Loki
+>https://github.com/shubham123ch/Consumer_Complaints_Analysis
 
 ----
 ##  Deep Learning: 
@@ -34,7 +74,7 @@ Design and build a scalable machine learning/DL pipeline to predict given consum
 ---
 Artificial Neural Network, or ANN, is a group of multiple perceptrons/ neurons at each layer. ANN is also known as a Feed-Forward Neural network because inputs are processed only in the forward direction
 
-#### Package Size Recognition(DL)/TRANSPORT:
+#### Package Size Recognition(DL)/TRANSPORT:(Ongoing)
 to check the package size , shape etc and
 estimate the real cost is always a big.
 An automated system which can analyze the package size, shape etc. and
@@ -43,28 +83,41 @@ estimate the probabe cost for that package.
 ### Convolution Neural Network (CNN/Fast R-CNN/Faster R-CNN/YOLO/SSD/Detectron/DeepSORT)
 ---
 Though convolutional neural networks were introduced to solve problems related to image data, they perform impressively on sequential inputs as well.
-####  Pataa Navigation: Property Image Classification: 
+####  Pataa Navigation: Property Image Classification:
+Sep 2022 - Dec 2022(Completed)
+
+Associated with Pataa®
+The classification of image dataset at the time of uploading in “pataa” account creation
+(image/property). Dataset created by user, targeted areas are valid or not.Therefore
+continuous monitoring of regions/Image is mandatory. An Automatic/Api based data control
+System can prove to be a solution to above mentioned problems.
+Automatic Image Counter Control can also help in drawing inferences from the recorded
+data.
+#### Tech Stack Used:
+1. Front End API call or web for demo used Streamlit and React .
+2. Backend Trained Model using google teachable Machine as well as keras library.
+3. Database User Input.
+4. Deployment AWS,android. 
 > https://github.com/shubham123ch/Pataa_image_classifier
 
-#### Automatic number-plate recognition with OCR (ANPR):
+
+### Automatic number-plate recognition with OCR (ANPR):(Ongoing)
+
 >
 
-#### Object Size Recognition(CV)/TRANSPORT:
+#### Object Size Recognition(CV)/TRANSPORT:(Ongoing)
 The main objective here is –
 1. The user should allow to give various pictures from 360 degree angles for any box.
 2. It will take every input and will do fully check & give the value (length, height, width,volume etc) after clicking the submit button.
 3.I can add more features as per requirement.
 
---
 
-
-#### Brand Recognition(CV)/MARKETING:
+#### Brand Recognition(CV)/MARKETING:(Ongoing)
 Here our objectives are:-
 1. To detect the brands logos are appearing in any content like videos, images, Box & Objects etc.
 2. From their make an analysis to calculate earned media from the content or Classify the brand collections.
 3. Determine the cost estimation for the creators whose content it belong to.
 
---
 ---
 
 ## Natural Language Processing:
