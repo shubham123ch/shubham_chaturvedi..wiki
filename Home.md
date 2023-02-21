@@ -14,7 +14,7 @@ Associated with Pataa®
 The in-depth analysis of causes such as the number of Pataa accounts created followed by regions,targeted areas.Therefore continuous monitoring of regions is mandatory. An Automatic/Api based data control System can prove to be a solution to above mentioned problems. 
 Automatic Traffic Counter Control can also help in drawing inferences from the recorded data.
 
-#### Tech Stack Used: 
+##### Tech Stack Used: 
 Front End- HTML/CSS/JS.
 Backend- Python(flask),Java Script(Leaflet,D3.js,anychart.js ),Geoserver.
 Database- PostgreSQL,Postgis.
@@ -44,13 +44,13 @@ Visualisation of Coronovirus Case Statistics using R, Shiny and Plotly.
 
 ### Consumer Complaint Analysis (AIOPS PROJECT/NLP):
 Mar 2022 - Feb 2023(completed)
-#### Problem Statement
+##### Problem Statement
 Complaints can give us insights into problems people are experiencing in the marketplace and help us to undestand the reason and do necessary modification in exisiting financial product if required.
 
-#### Solution Proposed: 
+##### Solution Proposed: 
 By understanding existing complaints registered against financial products we can create an ML model that can help us to identify newly registered complaints whether they are problematic or not and accordingly company can take quick action to resolve the issue, and satisfy the customer's need.
 
-#### Tech Stack Used:
+##### Tech Stack Used:
 1. Python 
 2. PySpark
 3. PySpark ML
@@ -59,7 +59,7 @@ By understanding existing complaints registered against financial products we ca
 6. S3 Bucket
 7. Artifact Registry
 
-#### Dashboarding:
+##### Dashboarding:
 1. Grafana
 2. Prometheus
 3. Node Exporter
@@ -74,11 +74,7 @@ By understanding existing complaints registered against financial products we ca
 ---
 Artificial Neural Network, or ANN, is a group of multiple perceptrons/ neurons at each layer. ANN is also known as a Feed-Forward Neural network because inputs are processed only in the forward direction
 
-#### Package Size Recognition(DL)/TRANSPORT:(Ongoing)
-to check the package size , shape etc and
-estimate the real cost is always a big.
-An automated system which can analyze the package size, shape etc. and
-estimate the probabe cost for that package.
+
 
 ### Convolution Neural Network (CNN/Fast R-CNN/Faster R-CNN/YOLO/SSD/Detectron/DeepSORT)
 ---
@@ -93,7 +89,7 @@ continuous monitoring of regions/Image is mandatory. An Automatic/Api based data
 System can prove to be a solution to above mentioned problems.
 Automatic Image Counter Control can also help in drawing inferences from the recorded
 data.
-#### Tech Stack Used:
+##### Tech Stack Used:
 1. Front End API call or web for demo used Streamlit and React .
 2. Backend Trained Model using google teachable Machine as well as keras library.
 3. Database User Input.
@@ -101,22 +97,29 @@ data.
 > https://github.com/shubham123ch/Pataa_image_classifier
 
 
-### Automatic number-plate recognition with OCR (ANPR):(Ongoing)
+#### Automatic number-plate recognition with OCR (ANPR):(Ongoing)
 
 >
-
-#### Object Size Recognition(CV)/TRANSPORT:(Ongoing)
-The main objective here is –
-1. The user should allow to give various pictures from 360 degree angles for any box.
-2. It will take every input and will do fully check & give the value (length, height, width,volume etc) after clicking the submit button.
-3.I can add more features as per requirement.
-
 
 #### Brand Recognition(CV)/MARKETING:(Ongoing)
 Here our objectives are:-
 1. To detect the brands logos are appearing in any content like videos, images, Box & Objects etc.
 2. From their make an analysis to calculate earned media from the content or Classify the brand collections.
 3. Determine the cost estimation for the creators whose content it belong to.
+>
+
+#### Object/Package Size Recognition(CV)/Logistics:(Ongoing)
+The main objective here is –
+1. The user should allow to give various pictures from 360 degree angles for any box.
+2. It will take every input and will do fully check & give the value (length, height, width,volume etc) after clicking the submit button.
+3.I can add more features as per requirement.
+to check the package size , shape etc and
+estimate the real cost is always a big.
+An automated system which can analyze the package size, shape etc. and
+estimate the probable cost for that package.
+
+
+>
 
 ---
 
@@ -166,12 +169,12 @@ from various sensors to forecast or generate reports and to feed this informatio
 
 > https://github.com/shubham123ch/Financial_analysis.
 
- Web_Scrape:
+#### Web_Scrape:
 collaborative task to fetch data and generate insight.
 
 > https://github.com/shubham123ch/ts-mesh-pipeline
 
- Django_Api_Jwt Task:
+#### Django_Api_Jwt Task:
 To create login page with JWT authentication.
 
 > https://github.com/shubham123ch/django_API_JWT
@@ -179,7 +182,7 @@ To create login page with JWT authentication.
 
 ------
 ##  Major Projects:
-### CHATTING SYSTEM:
+#### CHATTING SYSTEM:
 > https://github.com/shubham123ch/chat-system.git
 
 ---
