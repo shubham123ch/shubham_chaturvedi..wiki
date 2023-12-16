@@ -1,8 +1,8 @@
 # Certifications
 
-* Google Cloud Certified: Associate Cloud Engineer Google Cloud Certified: [Associate Cloud Engineer Google](https://google.accredible.com/86d38677-00f3-4039-8883-042c16534ab6)
+* [Associate Cloud Engineer Google Cloud Certified: Associate Cloud Engineer Google](https://google.accredible.com/86d38677-00f3-4039-8883-042c16534ab6)
 
-* Data Science & AI intern(https://drive.google.com/file/d/1b_MRi8aezh-BYkMj4-Lf8td0OG0w1XTO/view)
+* [Data Science & AI intern](https://drive.google.com/file/d/1b_MRi8aezh-BYkMj4-Lf8td0OG0w1XTO/view)
 
 * [Machine learning to Deep Learning: A journey for remote sensing data classification.](https://drive.google.com/file/d/1DKYK5xrWsJ3XpjZvBcOzE9tsmTFUvxdW/view?usp=drivesdk)
 
