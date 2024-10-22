@@ -11,14 +11,28 @@ Note: Data used in the projects (accessed under data directory) is for demonstra
 Jul 2022 - Oct 2022
 
 Associated with Pataa®
-The in-depth analysis of causes such as the number of Pataa accounts created followed by regions,targeted areas.Therefore continuous monitoring of regions is mandatory. An Automatic/Api based data control System can prove to be a solution to above mentioned problems. 
-Automatic Traffic Counter Control can also help in drawing inferences from the recorded data.
+**Overview:**  Develop an interactive GIS dashboard to visualize and analyze Pataa account creation data, providing insights into regional trends and targeted areas.
+**Key Features:** 
+Heatmap Visualization: Display density of Pataa accounts created across regions.
+Regional Analysis: Drill-down into specific regions to view detailed account data.
+Targeted Area Analysis: Identify and visualize targeted areas with high account creation activity.
+Data Filtering: Filter data by date range, region, and account type.
+#### Tech Stack:
+##### Frontend:
+* HTML/CSS/JS for dashboard layout and design
+* React Leaflet for interactive map visualization
+* D3.js for data visualization and charts
+* Anychart.js for additional charting capabilities
+* jQuery AJAX (JavaScript) for API calls
 
-##### Tech Stack Used: 
-Front End- HTML/CSS/JS.
-Backend- Python(flask),Java Script(Leaflet,D3.js,anychart.js ),Geoserver.
-Database- PostgreSQL,Postgis.
-Deployment- AWS.
+##### Backend:
+* Python for data processing and API interaction
+##### Database:
+* PostgreSQL for relational data storage
+* PostGIS for spatial data management
+* GeoServer for geospatial data publishing
+##### Deployment:
+* AWS for scalable and secure deployment
 
 ![Pataa GIS Dashboard](https://github.com/shubham123ch/shubham_chaturvedi./blob/gh-pages/screenshot/city_level_intregation4.png)
 ![](https://github.com/shubham123ch/shubham_chaturvedi./blob/gh-pages/screenshot/mp_city_data.png)
@@ -28,22 +42,30 @@ Deployment- AWS.
 ### Satna Smart City Development Limited · Internship
 Sep 2020 - Dec 2020 · 4 mos
 
-Working with data reports & Preprocessing,Dashboard,Infographics,RFP(request for proposal) using advance excel and power BI.
+Completed internship with hands-on experience in:
+* Data reporting and preprocessing using Advanced Excel.
+* Data visualization and dashboard creation with Power BI.
+* Infographic design for effective data communication.
+* Request for Proposal (RFP) management.
+
 ![power BI Dashboard](https://github.com/shubham123ch/shubham_chaturvedi.github.io/blob/gh-pages/screenshot/spot4.png)
 ![excel1](https://github.com/shubham123ch/shubham_chaturvedi.github.io/blob/gh-pages/screenshot/swm4.png) 
 ![excel2](https://github.com/shubham123ch/shubham_chaturvedi.github.io/blob/gh-pages/screenshot/3p.png)
 ![presentation](https://github.com/shubham123ch/shubham_chaturvedi.github.io/blob/gh-pages/screenshot/waiste%20pp.png) 
  
 ----
+<!--
 R:
 Visualisation of Coronovirus Case Statistics using R, Shiny and Plotly.
 > https://github.com/shubham123ch/3.shiny-project-coursera#visualisation-of-coronovirus-case-statistics-using-r-shiny-and-plotly.
-
+-->
 
 ##  Machine Learning/PySpark and AIOPS:
 
 ### Consumer Complaint Analysis (AIOPS PROJECT/NLP):
 Mar 2022 - Feb 2023(completed)
+
+Associated with Ineuron®
 ##### Problem Statement
 Complaints can give us insights into problems people are experiencing in the marketplace and help us to undestand the reason and do necessary modification in exisiting financial product if required.
 
@@ -68,35 +90,52 @@ By understanding existing complaints registered against financial products we ca
 >https://github.com/shubham123ch/Consumer_Complaints_Analysis
 
 ----
-##  Deep Learning: 
-
+###  Deep Learning: 
+---
+<!---
 ### Artificial Neural Network (ANN)
 ---
 Artificial Neural Network, or ANN, is a group of multiple perceptrons/ neurons at each layer. ANN is also known as a Feed-Forward Neural network because inputs are processed only in the forward direction
 
+--->
 
+## Convolution Neural Network (CNN/Fast R-CNN/Faster R-CNN/YOLO/SSD/Detectron/DeepSORT)
 
-### Convolution Neural Network (CNN/Fast R-CNN/Faster R-CNN/YOLO/SSD/Detectron/DeepSORT)
----
 Though convolutional neural networks were introduced to solve problems related to image data, they perform impressively on sequential inputs as well.
-####  Pataa Navigation: Property Image Classification:
+####  Pataa Navigation: Real-time Image Classification and Monitoring for "Pataa" During Account Creation:
 Sep 2022 - Dec 2022(Completed)
 
 Associated with Pataa®
-The classification of image dataset at the time of uploading in “pataa” account creation
-(image/property). Dataset created by user, targeted areas are valid or not.Therefore
-continuous monitoring of regions/Image is mandatory. An Automatic/Api based data control
-System can prove to be a solution to above mentioned problems.
-Automatic Image Counter Control can also help in drawing inferences from the recorded
-data.
-##### Tech Stack Used:
-1. Front End API call or web for demo used Streamlit and React .
-2. Backend Trained Model using google teachable Machine as well as keras library.
-3. Database User Input.
-4. Deployment AWS,android. 
-> https://github.com/shubham123ch/Pataa_image_classifier
+	
+**Problem Statement:** During "Pataa" account creation, classify user-uploaded images into predefined categories (e.g., property types) to ensure data accuracy. Validate targeted areas within images to prevent misinformation.
+
+**Computer Vision Tasks:**
+
+* Image Classification: Assign images to categories (e.g., residential, commercial, industrial) using Convolutional Neural Networks (CNNs).
+* Object Detection: Identify and validate specific regions within images (e.g., buildings, landmarks).
+* Image Segmentation: Separate images into distinct regions of interest(Property or Non- Property dataset).
+
+**Tech Stack:**
+
+* Frontend: React for web API calls
+* Backend: FastAPI, trained CNN models using Google Teachable Machine and Keras library.
+* Database: User input storage and open dataset.
+* Deployment: AWS Elastic Beanstalk, EC2 instances.
+
+**Advantages:**
+
+1. Real-time image classification and validation
+2. Automatic monitoring of uploaded images
+3. Improved data accuracy and reduced misinformation
+
+**Future Enhancements:**
+
+* Integrate more advanced computer vision techniques (e.g., semantic segmentation)
+* Implement active learning for continuous model improvement
+* Expand to other image classification tasks (e.g., image moderation)
 
 
+<!---
 #### Automatic number-plate recognition with OCR (ANPR):(Ongoing)
 
 >
@@ -185,5 +224,6 @@ To create login page with JWT authentication.
 #### CHATTING SYSTEM:
 > https://github.com/shubham123ch/chat-system.git
 
+-->
 ---
 If you liked what you saw, want to have a chat with me about the portfolio, work opportunities, or collaboration, please send an email at shubham123ch@gmail.com .
