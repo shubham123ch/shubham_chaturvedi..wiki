@@ -21,15 +21,13 @@ Data Filtering: Filter data by date range, region, and account type.
 ##### Frontend:
 * HTML/CSS/JS for dashboard layout and design
 * React Leaflet for interactive map visualization
-* D3.js for data visualization and charts
-* Anychart.js for additional charting capabilities
-* jQuery AJAX (JavaScript) for API calls
+* D3.js,Anychart.js for data visualization and charts
 
 ##### Backend:
 * Python for data processing and API interaction
 ##### Database:
 * PostgreSQL for relational data storage
-* PostGIS for spatial data management
+* PostGIS,Geojson for spatial data management
 * GeoServer for geospatial data publishing
 ##### Deployment:
 * AWS for scalable and secure deployment
@@ -67,7 +65,7 @@ Mar 2022 - Feb 2023(completed)
 
 Associated with Ineuron®
 ##### Problem Statement
-Complaints can give us insights into problems people are experiencing in the marketplace and help us to undestand the reason and do necessary modification in exisiting financial product if required.
+Complaints can give us insights into problems people are experiencing in the marketplace and help us to understand the reason and do necessary modification in existing financial product if required.
 
 ##### Solution Proposed: 
 By understanding existing complaints registered against financial products we can create an ML model that can help us to identify newly registered complaints whether they are problematic or not and accordingly company can take quick action to resolve the issue, and satisfy the customer's need.
@@ -84,9 +82,7 @@ By understanding existing complaints registered against financial products we ca
 ##### Dashboarding:
 1. Grafana
 2. Prometheus
-3. Node Exporter
-4. Promtail
-5. Loki
+
 >https://github.com/shubham123ch/Consumer_Complaints_Analysis
 
 >https://drive.google.com/file/d/1b_MRi8aezh-BYkMj4-Lf8td0OG0w1XTO/view?usp=drivesdk&authuser=0
