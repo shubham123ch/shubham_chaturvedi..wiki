@@ -118,9 +118,7 @@ Associated with Pataa®
 * Image Segmentation: Separate images into distinct regions of interest(Property or Non- Property dataset).
 
 **Tech Stack:**
-
-* Frontend: React for web API calls
-* Backend: FastAPI, trained CNN models using Google Teachable Machine and Keras library.
+* Backend: FastAPI, trained CNN models using  MobileNet,Faster R-CNN, Mask R-CNN and TensorFlow/Keras, PyTorch library.
 * Database: User input storage and open dataset.
 * Deployment: AWS Elastic Beanstalk, EC2 instances.
 
