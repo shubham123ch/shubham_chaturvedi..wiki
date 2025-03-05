@@ -114,13 +114,14 @@ Associated with Pataa®
 **Computer Vision Tasks:**
 
 * Image Classification: Assign images to categories (e.g., residential, commercial, industrial) using Convolutional Neural Networks (CNNs).
+<!---
 * Object Detection: Identify and validate specific regions within images (e.g., buildings, landmarks).
 * Image Segmentation: Separate images into distinct regions of interest(Property or Non- Property dataset).
-
+--->
 **Tech Stack:**
-* Backend: FastAPI, trained CNN models using  MobileNet,Faster R-CNN, Mask R-CNN and TensorFlow/Keras, PyTorch library.
+* Backend: FastAPI, trained CNN models using  MobileNet,Inception V3, TensorFlow/Keras library.
 * Database: User input storage and open dataset.
-* Deployment: AWS Elastic Beanstalk, EC2 instances.
+* Deployment: GCS.
 
 **Advantages:**
 
@@ -131,9 +132,11 @@ Associated with Pataa®
 **Future Enhancements:**
 
 * Integrate more advanced computer vision techniques (e.g., semantic segmentation)
-* Implement active learning for continuous model improvement
-* Expand to other image classification tasks (e.g., image moderation)
+* Implement active learning for continuous model improvement.
 
+<!--
+* Expand to other image classification tasks (e.g., image moderation)
+-->
 
 <!---
 #### Automatic number-plate recognition with OCR (ANPR):(Ongoing)
